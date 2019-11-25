@@ -1,0 +1,5 @@
+- [ ] Start, restart, end quiz
+- [ ] Show cards one by one, 5 seconds each
+- [ ] Keep track of progress with progress bar
+- [ ] Keep track with correct/incorrect piles
+- [ ] Select from two choices during quiz time
