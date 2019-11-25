@@ -1,4 +1,4 @@
-This project will use the following:
+This project will be using the following:
 
 * JavaScript
 * HTML5/CSS
