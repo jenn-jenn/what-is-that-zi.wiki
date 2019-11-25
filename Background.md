@@ -1,1 +1,1 @@
-Backend Routes
+Flashcards is one way of retaining information in chunks. This will teach the user Traditional Chinese characters. It will have the character and its definition. Each round will be of 10 characters. User will be able to start with a button. Every round will be a new set of 10 characters. Before the quiz, each card will show up for 5 seconds. The quiz will give two choices for user to pick. The card will be sent to the "O" pile (correct) if user chooses the correct answer, otherwise it will go to the "X" pile (incorrect). User can restart or end the quiz. 
