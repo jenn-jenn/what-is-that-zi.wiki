@@ -6,3 +6,5 @@ Welcome to the chinese-flash-cards wiki!
 * <a href="https://github.com/jenn-jenn/chinese-flash-cards/wiki/Functionality-&-MVP-List">Functionality & MVP List</a>
 * <a href="https://github.com/jenn-jenn/chinese-flash-cards/wiki/Wireframes">Wireframes</a>
 * <a href="https://github.com/jenn-jenn/chinese-flash-cards/wiki/Wireframes">Architecture & Technologies</a>
+* <a href="https://github.com/jenn-jenn/chinese-flash-cards/wiki/Implementation-Timeline">Implementation Timeline</a>
+* <a href="https://github.com/jenn-jenn/chinese-flash-cards/wiki/Bonus-features">Bonus feature</a>
