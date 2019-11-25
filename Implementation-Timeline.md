@@ -13,6 +13,7 @@
 
 **Day 3** 
 * Continue the above
+* Style CSS
 * Test for bugs
 * Deploying to heroku
 
