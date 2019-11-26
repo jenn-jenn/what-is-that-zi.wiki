@@ -1,6 +1,5 @@
 **Day 1**
-* Setup webpack and any modules
-* Learn HTML5
+* Setup canvas
 * Decide on how to separate files (if needed)
 * Be able to randomly pick 10 characters from another file
 * Start, Directions section
