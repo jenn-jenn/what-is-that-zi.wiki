@@ -2,7 +2,6 @@ This project will be using the following:
 
 * JavaScript
 * HTML5/CSS
-* Webpack
 
 **Other Resources:**
 * `dictionary.js` provided by [Make Me a Hanzi](https://github.com/skishore/makemeahanzi)
