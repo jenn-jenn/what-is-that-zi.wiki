@@ -1,6 +1,6 @@
-Welcome to the chinese-flash-cards wiki!
+Welcome to the What is that Zi?! wiki!
 
-<a href="">Chinese Flash Cards Live</a>
+<a href="">What is that Zi?! Live</a>
 
 * <a href="https://github.com/jenn-jenn/chinese-flash-cards/wiki/Background">Background</a>
 * <a href="https://github.com/jenn-jenn/chinese-flash-cards/wiki/Functionality-&-MVP-List">Functionality & MVP List</a>
